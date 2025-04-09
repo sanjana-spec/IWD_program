@@ -1,0 +1,41 @@
+<!-- country drop-down(india, china, germany, usa),
+table with airport_id, city, longitude and lattitude-->
+<html>
+    <head>
+       <style>
+             body{
+                background-image:url("../aviation/Aircraft-HD-Background-Wallpaper-34402.jpg");
+                background-size: cover;
+            }
+            form{
+                align-items:center;
+                margin-left: 550px;
+                margin-top: 150px;
+            }
+        </style>
+        <script src="data.js"></script>
+    </head>
+    <body>
+        
+        <form name="airlineForm">
+            <br>
+            <br>
+            Country :
+            <select name="country">
+                <option value="Australia">Australia</option>
+                <option value="USA">USA</option>
+                <option value="Germany">Germany</option>
+                <option value="United States">United States</option>
+                <option value="Egypt">Egypt</option>
+                <option value="Mexico">Mexico</option>
+                <option value="Turkey">Turkey</option>
+            </select>
+            <br>
+            <br>
+            <input type="button" value="Submit" onClick="fn()"/>
+            <br>
+            <br>
+            <div id="result"></div>
+        </form>
+    </body>
+</html>

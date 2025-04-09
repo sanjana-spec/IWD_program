@@ -1,0 +1,24 @@
+<!-- wap called word.html where user enters a number between 0 - 9 , display the word 
+ equavelnt and reuse the code...-->
+ <html>
+    <head>
+        <script src="Convert.js">
+         //reusing the code from previous example
+        </script>
+    </head>
+    <body>
+        <form name="numberForm"><!-- as we are reusing the code 
+            we are using the same nameconventions..-->
+            <br>
+            <br>
+            Number : <!-- the type="number" is introduced in html-5 where we have the up-down arrow -->
+            <input type="number" name="num" min="0" max="9" siz="5"/>
+            <br>
+            <br>
+            <input type="button" value="Submit" onClick="convert()"/>
+            <br>
+            <br>
+            <div id="result"></div>
+        </form>
+    </body>
+ </html>

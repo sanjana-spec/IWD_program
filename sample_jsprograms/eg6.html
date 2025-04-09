@@ -1,0 +1,31 @@
+<!-- This is about arrays in javascript-->
+ <html>
+    <head>
+        <script>
+            // var here is not datatype,, it is the declaration of a variable which can hold any datatype
+            var arr = [1,2,3,4,5];//declaration of array in js
+            for(var i =0; i < arr.length; i++){
+                console.log(arr[i]);
+            }
+            console.log("----------------");
+            for(let j in arr){
+                console.log(arr[j]);
+            }
+            //for(let j of arr){
+            //   console.log(j);
+            //}
+            console.log("----------------");
+            var colors = ['red','blue','green'];
+            for(var i=0; i< colors.length; i++){
+                console.log(colors[i]);
+            }
+            console.log("----------------");
+            for(let j of colors){
+                console.log(j);
+            }
+        </script>
+    </head>
+    <body>
+
+    </body>
+ </html>

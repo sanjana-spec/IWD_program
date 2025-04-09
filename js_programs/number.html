@@ -1,0 +1,35 @@
+<!-- wap to accept a number from 0-9 from the user and display th edigit equivalent word -->
+ <html>
+    <head>
+        <script src="Convert.js">
+            //we are shifting the js code into separate file
+            //js is avail in the convert.js(src-source)
+        </script>
+
+    </head>
+    <body>
+        <form name="numberForm">
+            <br>
+            <br>
+            Number :
+            <select name="num"> <!-- select is a tag for drop-down-->
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+            </select>
+            <br>
+            <br>
+            <input type="button" value="Submit"onClick="convert()"/>
+            <br>
+            <br>
+            <div id="result"></div><!-- div doesnt have any content here and js will pass the content here--> 
+        </form>
+    </body>
+ </html>

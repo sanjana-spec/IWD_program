@@ -1,0 +1,31 @@
+<!-- wap which displays a message called as welcome to js, below this we have 4 buttons red, blue , green and violet
+ whenever the button is clicked the corresponding color is changed..-->
+ <html>
+    <head>
+        <script>
+            function changecolor(par){
+                console.log("Inside change color function.");
+                console.log('par = '+par);
+                //inner.HTML--> is used to change the content and style.color --> for styling
+                document.getElementById('result').style.color = par;
+            }
+        </script>
+
+    </head>
+    <body>
+        <br>
+        <br>
+        <h1>
+            <div id="result">
+                Welcome to JavaScript
+            </div>
+        </h1>
+        <br>
+        <br>
+        <br>
+        <input type="button" value="Red" onClick="changecolor('red')"/>
+        <input type="button" value="Blue" onClick="changecolor('blue')"/>
+        <input type="button" value="Orange" onClick="changecolor('Orange')"/>
+        <input type="button" value="Green" onClick="changecolor('green')"/>
+    </body>
+ </html>

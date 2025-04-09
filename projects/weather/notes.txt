@@ -1,0 +1,5 @@
+api key: 77145cb18019a59f96f547794ab68e7e 
+api key: 9d6404d8b3ffacfe711e545459d41eff
+
+https://api.openweathermap.org/data/2.5/weather?q=bangalore&units=metric&appid=77145cb18019a59f96f547794ab68e7e
+https://api.openweathermap.org/data/2.5/weather?q=bangalore&units=metric&appid=9d6404d8b3ffacfe711e545459d41eff

@@ -1,0 +1,24 @@
+<!-- variable hoisting-->
+ <html>
+    <head>
+        <script>
+            // gives as "undefined"
+            function fn(){
+                console.log(i);
+                var i = 19;
+            }
+            fn();
+            console.log("---------------");
+            // we get error in the below program as "let" is used
+            function f(){
+                console.log(i);
+                let i = 20;
+            }
+            f();
+        </script>
+    </head>
+    <body>
+
+
+    </body>
+ </html>

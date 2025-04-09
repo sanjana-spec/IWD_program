@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <script>
+            //prepare fruits table
+            var frtable = '<table border="7" >';
+                frtable = frtable + '<tr><th>Fruits</th><th>Price</th><tr>';
+                frtable = frtable + '<tr><td>Apple</td><td>140</td><tr>';
+                frtable = frtable + '<tr><td>Orange</td><td>70</td><tr>';
+                frtable = frtable + '<tr><td>Grapes</td><td>110</td><tr>';
+                frtable = frtable + '<tr><td>Watermelon</td><td>60</td><tr>';
+                frtable = frtable + '</table>';
+            var vegtable = '<table border="7" >';
+                vegtable = vegtable + '<tr><th>Vegetables</th><th>Price</th><tr>';
+                vegtable = vegtable + '<tr><td>Potato</td><td>140</td><tr>';
+                vegtable = vegtable + '<tr><td>Carrot</td><td>70</td><tr>';
+                vegtable = vegtable + '<tr><td>Tomato</td><td>110</td><tr>';
+                vegtable = vegtable + '<tr><td>Raddish</td><td>50</td><tr>';
+                vegtable = vegtable + '</table>';
+            function fruitsveg(){
+                console.log("Inside fruitsveg!");
+                //check which radio-button is clicked
+                //here the item is the value of radio-button
+                var item = document.fruitsVegeForm.item.value;
+                console.log('item = '+ item);
+
+                if(item == 'F'){
+                    document.getElementById('result').innerHTML = frtable;
+                }
+                if(item == 'V'){
+                    document.getElementById('result').innerHTML = vegtable;
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <form name="fruitsVegeForm">
+            <br>
+            <br>
+            Item :
+            <!-- both fruits and vegetables are also displayed-->
+            <input type="radio" name="item" value="F"/>Fruits
+            <input type="radio" name="item" value="V"/>Vegetables
+            <!-- the name should be same for radio buttons inorder to select either of them-->
+            <br>
+            <br>
+            <input type="button" value="Submit"onClick="fruitsveg()" />
+            <div id="result"></div>
+        
+        </form>
+    </body>
+</html>

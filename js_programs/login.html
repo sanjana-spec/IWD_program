@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <script>
+            function login(){
+                 // modification:-
+                // var username= document.loginForm.username;
+                //so then we can use it simply as if(username.value/username.value.length)
+                //same goes for password also....
+                console.log("Inside login function.");
+                //check for blank
+                if(document.loginForm.username.value == ''){
+                    alert('Please enter a valid username!');
+                    // places the cursor (using a function focus) where ever there is the error
+                    document.loginForm.username.focus();
+                    return false;
+                }
+                //check for character length
+                if(document.loginForm.username.value.length < 8){
+                    alert('Username should be minimum of 8 characters!');
+                    return false;
+                }
+                //check for blank password
+                if(document.loginForm.password.value ==''){
+                    alert("Please type the password");
+                    document.loginForm.password.focus();
+                    return false;
+                }
+                if(document.loginForm.password.value.length < 8){
+                    alert("Password should be minimum of 8 caharcters");
+                    return false;
+                }
+                //if the above conditions are not met
+                return true;
+
+            }
+           
+        </script>
+
+    </head>
+    <body>
+        <form name="loginForm">
+            <br>
+            <br>
+            Username :
+            <input type="text" name="username" size="20" />
+            <br>
+            <br>
+            Password :
+            <!-- as type is password we get '*' when we type it.-->
+            <input type="password" name="password" size="20"/>
+            <br>
+            <br>
+            <input type="button" value="Submit" onClick="login()"/>
+        </form>
+    </body>
+</html>

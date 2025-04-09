@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <script>
+          function  welcome(){
+            console.log("Inside welcome");
+            //get the value typed in the box
+            var personName = document.welcomeForm.personName.value;
+            console.log(personName);
+            //prepare the output
+            var message = 'Welcome to ' + personName;
+            //display the output
+            //The message is stored to div
+            document.getElementById('result').innerHTML = message;
+          }
+        </script>
+
+    </head>
+    <body>
+        <form name="welcomeForm">
+        <br>
+        <br>
+        Name :
+        <input type="text" name="personName" size="30" />
+        <br>
+        <br>
+        <input type="button" value="Submit" onClick="welcome()" />
+        <!-- <input type="text" name="personName" size="30" required/>
+        <br>
+        <br>
+        <input type="submit" value="Submit" onClick="welcome()" />-->
+        <br>
+        <br>
+        <div id="result"></div>
+        </form>
+    </body>
+</html>
